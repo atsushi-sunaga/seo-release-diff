@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "url": "https://example.com/guide/",
+  "status": 200,
+  "captured_at": "架空サンプル",
+  "robots_headers": [],
+  "location": null,
+  "html": "<!doctype html><html lang=\"ja\"><head><meta charset=\"utf-8\"><title>ガイド | Sample</title><link rel=\"canonical\" href=\"https://example.com/\"><meta name=\"robots\" content=\"noindex, follow\"></head><body><h1>広告運用ガイド</h1><a href=\"/guide/setup/\">設定方法</a><a href=\"/contact/\">問い合わせ</a><a href=\"/guide/new/\">新機能</a></body></html>\n"
+}

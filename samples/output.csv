@@ -1,0 +1,30 @@
+﻿"項目","判定","改修前","改修後","注記"
+"HTTPステータス","変更なし","200","200","リダイレクトは追跡しません。200でもインデックスを保証しません。"
+"Location","変更なし","なし","なし","取得済みの応答ヘッダーのみ。"
+"title","変更あり","広告運用ガイド | Sample","ガイド | Sample","順序と重複を保持。"
+"description","変更あり","広告運用の基礎を解説","なし","順序と重複を保持。"
+"H1","変更なし","広告運用ガイド","広告運用ガイド","順序と重複を保持。"
+"canonical（HTML）","重要確認","https://example.com/guide/","https://example.com/","意図した正規URLか確認。HTTP Linkヘッダー、Google選択canonicalは対象外。"
+"noindex（Google向け）","重要確認","検出なし","検出","robots / googlebot / X-Robots-Tagのnoindex・noneを確認。ヘッダー未取得でnoindexを断定しません。"
+"robots設定","変更あり","{
+  ""meta"": [],
+  ""header"": []
+}","{
+  ""meta"": [
+    ""noindex, follow""
+  ],
+  ""header"": []
+}","Googlebot向け以外のヘッダーも原文で表示。"
+"内部リンクの減少","変更あり","/guide/report/","なし","各ページと同一オリジンのリンクをパス＋クエリで比較。対象はa要素。"
+"内部リンクの追加","変更あり","なし","/guide/new/","同一オリジン・重複除外。フラグメントは無視。"
+"JSON-LD","重要確認","{
+  ""scripts"": 1,
+  ""bad"": 0,
+  ""types"": [
+    ""Article""
+  ]
+}","{
+  ""scripts"": 0,
+  ""bad"": 0,
+  ""types"": []
+}","個数・JSON解析エラー・@type集合のみ比較。属性値・意味・Microdata・RDFa・適格性は未検査。"

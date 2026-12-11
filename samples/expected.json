@@ -1,0 +1,126 @@
+[
+  {
+    "id": "status",
+    "name": "HTTPステータス",
+    "before": 200,
+    "after": 200,
+    "level": "same",
+    "note": "リダイレクトは追跡しません。200でもインデックスを保証しません。"
+  },
+  {
+    "id": "location",
+    "name": "Location",
+    "before": "なし",
+    "after": "なし",
+    "level": "same",
+    "note": "取得済みの応答ヘッダーのみ。"
+  },
+  {
+    "id": "title",
+    "name": "title",
+    "before": [
+      "広告運用ガイド | Sample"
+    ],
+    "after": [
+      "ガイド | Sample"
+    ],
+    "level": "review",
+    "note": "順序と重複を保持。"
+  },
+  {
+    "id": "description",
+    "name": "description",
+    "before": [
+      "広告運用の基礎を解説"
+    ],
+    "after": [],
+    "level": "review",
+    "note": "順序と重複を保持。"
+  },
+  {
+    "id": "h1",
+    "name": "H1",
+    "before": [
+      "広告運用ガイド"
+    ],
+    "after": [
+      "広告運用ガイド"
+    ],
+    "level": "same",
+    "note": "順序と重複を保持。"
+  },
+  {
+    "id": "canonical",
+    "name": "canonical（HTML）",
+    "before": [
+      "https://example.com/guide/"
+    ],
+    "after": [
+      "https://example.com/"
+    ],
+    "level": "high",
+    "note": "意図した正規URLか確認。HTTP Linkヘッダー、Google選択canonicalは対象外。"
+  },
+  {
+    "id": "noindex",
+    "name": "noindex（Google向け）",
+    "before": false,
+    "after": true,
+    "level": "high",
+    "note": "robots / googlebot / X-Robots-Tagのnoindex・noneを確認。ヘッダー未取得でnoindexを断定しません。"
+  },
+  {
+    "id": "robots",
+    "name": "robots設定",
+    "before": {
+      "meta": [],
+      "header": []
+    },
+    "after": {
+      "meta": [
+        "noindex, follow"
+      ],
+      "header": []
+    },
+    "level": "review",
+    "note": "Googlebot向け以外のヘッダーも原文で表示。"
+  },
+  {
+    "id": "links_removed",
+    "name": "内部リンクの減少",
+    "before": [
+      "/guide/report/"
+    ],
+    "after": [],
+    "level": "review",
+    "note": "各ページと同一オリジンのリンクをパス＋クエリで比較。対象はa要素。"
+  },
+  {
+    "id": "links_added",
+    "name": "内部リンクの追加",
+    "before": [],
+    "after": [
+      "/guide/new/"
+    ],
+    "level": "review",
+    "note": "同一オリジン・重複除外。フラグメントは無視。"
+  },
+  {
+    "id": "schema",
+    "name": "JSON-LD",
+    "before": {
+      "scripts": 1,
+      "bad": 0,
+      "types": [
+        "Article"
+      ]
+    },
+    "after": {
+      "scripts": 0,
+      "bad": 0,
+      "types": []
+    },
+    "level": "high",
+    "note": "個数・JSON解析エラー・@type集合のみ比較。属性値・意味・Microdata・RDFa・適格性は未検査。"
+  }
+]

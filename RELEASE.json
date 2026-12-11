@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "files": {
+    ".gitignore": "c2b127ad62460cd7a0ab7764bb760a268eb4e72eb6267622dd8b72c216b3c622",
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "README.md": "29435700c8c47391d5497d837a4bd1a4bf0702f11aa9648483cc0e3504f8895f",
+    "LICENSE": "a376001512c0bc8d5b61bf7ea187fbfdadb51a9d902abe4eba8aa1b7663b423e",
+    "SPEC.md": "414d129591bc39c918f45ea08cfd0c1719f962f992b6c1f4f0c39dd16f3fbc37",
+    "X_POST.md": "7e3bc50eab3e0e939e39a9dc56e5838d9f8fbe91c0969791b21f2b5c430d17b4",
+    "capture.py": "daa7830b28bcd698f96afbfc22306cb1019cdc3a8f97f26c4f46d67572fa11e3",
+    "index.html": "6350e2b2c65035250eed0b66d00514a81e7d2dbc8f6a6e96a18a8eda9a072e95",
+    "samples/after.html": "e9b6543a86c02de3958722a69cc456344ea712644542815903b414f917776dbf",
+    "samples/before.html": "aeb8fa7655d24ae99fae16c3f8ee19e8e2d91b4613e7b7613eaccbb515579163",
+    "samples/after.json": "888ac9898e80bb8b5d97be91126c00ad80ee4f05722b4a8932a00aa23b407cfd",
+    "samples/before.json": "c7fe9feace15274d0184cd5d1335e273ae28cd3d2d0f254ffc3939556e48f4b9",
+    "samples/expected.json": "b7d7a01cccc3942cdd6398dcf2038d3fe0b0fec246534c7ba9e350fba639a3ac",
+    "samples/output.csv": "d2a08f218a08173babc0a366d3cced2047332ab770040c3dc27c8b8a8923af7b",
+    "tests/test_capture.py": "0a8febe3c06133e9d0f3c20cd0492216d435647a0c511b99e14c1983c65b209a",
+    "tests/test_browser.py": "599b22dc2286c494cea97d83655484d2f9901013c488a407b72f60cd12f06ed0",
+    "docs/desktop.png": "7c89c3622b66890fc6f6b1906f06f50610346e0109db8f0d59137dcae4f533fd",
+    "docs/mobile.png": "6fdf75c811341a2e4e2d1ae95925ece86c7a35245ef8c6800d6ae143a876b3df",
+    "docs/result.png": "79a0c9f0c8e06d03f0f2bfe2dc92153d8a89fe0036e382c2dfcc5d0551a14476",
+    "docs/ogp.png": "735ce2b071929a26001a076937cf43df2f2b56b394bcaa32ee8d8d97ffd24359",
+    "docs/VALIDATION.md": "5143d1f7747fe5d6e5e7f5e44d8c37b1f252a2f5c2992a5920989d0f4eed03e6"
+  },
+  "x_text_sha256": "599ca1b092d37b171637413f49f595da45c0165f56a0af7f00119548cfb495be"
+}
