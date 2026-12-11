@@ -4,8 +4,12 @@
 
 ![架空データの実行結果](docs/ogp.png)
 
+[ブラウザで試す](https://atsushi-sunaga.github.io/seo-release-diff/) ｜ [固定版v1.0.0のZIPを取得](https://raw.githubusercontent.com/atsushi-sunaga/seo-release-diff/a6fdb8c2e1bb6bb82382cd650c54dbd1fe599a1a/release.zip)
+
+[承認済み固定版のソースと検証記録](https://github.com/atsushi-sunaga/seo-release-diff/tree/a6fdb8c2e1bb6bb82382cd650c54dbd1fe599a1a)
+
 ## 使い方
-1. このリポジトリの Code → Download ZIP から取得して展開し、index.html をブラウザで開きます。
+1. 上記のブラウザ版を開くか、固定版v1.0.0のZIPを取得・展開して index.html をブラウザで開きます。
 2. 「架空サンプルを試す」を選択すると、重要確認3件・変更あり5件・未確認0件が表示されます。
 3. 自分のページを比較する場合は、改修前後のHTMLファイルまたは capture.py で保存したJSONを読み込んでください。
 4. HTMLだけを入力する場合は、相対リンク解決用のページURLを入力します。HTTP状態やX-Robots-Tagが未取得の場合は、未確認のまま扱ってください。
@@ -36,4 +40,4 @@ Python 3.10以上の標準ライブラリだけで、明示指定したHTTP(S)�
 
 ブラウザ検査には開発環境のPlaywrightとChrome/Chromiumが必要です。利用者の通常操作にはPlaywrightは不要です。配布版のテストは samples/expected.json と samples/output.csv に照合します。
 
-制作：株式会社unravel。ライセンスはMIT案（権利者の一般公開承認待ち）。現在は非公開の配布準備版です。外部公開前に承認と公開後のOGP検査を行います。
+制作：株式会社unravel。2026年12月11日にv1.0.0をMITライセンスで一般公開しました。固定版の配布ZIP・ソース・検査結果は当時の状態を保持しており、一部文書にある「非公開」「承認待ち」は公開準備時点の記録です。
