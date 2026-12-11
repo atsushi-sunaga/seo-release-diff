@@ -41,3 +41,7 @@ Python 3.10以上の標準ライブラリだけで、明示指定したHTTP(S)�
 ブラウザ検査には開発環境のPlaywrightとChrome/Chromiumが必要です。利用者の通常操作にはPlaywrightは不要です。配布版のテストは samples/expected.json と samples/output.csv に照合します。
 
 制作：株式会社unravel。2026年12月11日にv1.0.0をMITライセンスで一般公開しました。固定版の配布ZIP・ソース・検査結果は当時の状態を保持しており、一部文書にある「非公開」「承認待ち」は公開準備時点の記録です。
+
+## 制作・お問い合わせ
+
+株式会社unravelが制作した無料ツールです。サイト改修・SEO設定の検証についてご相談がある場合は、[お問い合わせはこちら](https://unravelling-the-world.co.jp/media/contact/?utm_source=github&utm_medium=tool&utm_campaign=seo_release_diff)。
