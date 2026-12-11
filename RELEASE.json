@@ -21,7 +21,8 @@
     "docs/mobile.png": "6fdf75c811341a2e4e2d1ae95925ece86c7a35245ef8c6800d6ae143a876b3df",
     "docs/result.png": "79a0c9f0c8e06d03f0f2bfe2dc92153d8a89fe0036e382c2dfcc5d0551a14476",
     "docs/ogp.png": "735ce2b071929a26001a076937cf43df2f2b56b394bcaa32ee8d8d97ffd24359",
-    "docs/VALIDATION.md": "5143d1f7747fe5d6e5e7f5e44d8c37b1f252a2f5c2992a5920989d0f4eed03e6"
+    "docs/VALIDATION.md": "5143d1f7747fe5d6e5e7f5e44d8c37b1f252a2f5c2992a5920989d0f4eed03e6",
+    ".gitattributes": "274127d8ef11b775c53c5eadc0860fc8b8e8825c2949dd54808c55fe95ac114e"
   },
   "x_text_sha256": "599ca1b092d37b171637413f49f595da45c0165f56a0af7f00119548cfb495be"
 }
