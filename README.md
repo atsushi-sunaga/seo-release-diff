@@ -2,7 +2,9 @@
 
 サイト改修前後の静的HTML・HTTP情報を比較し、SEO設定の変更と確認すべき点を一覧化する無料のツールです。
 
-![架空データの実行結果](docs/ogp.png)
+![ブラウザ版・架空データの実行結果](docs/ogp-ashiato-57adf3706920.png)
+
+ブラウザ版はASHIATO参考のUI、青グラデーションヘッダー、同梱Webフォントによる表示に更新しています。比較機能・サンプル結果は従来どおりです。固定配布版v1.0.0のZIPと当時の検証資料は変更していません。ブラウザ版のフォントはSIL Open Font License 1.1に従い、[利用条件](assets/fonts/OFL.txt)をソースとは別に保管しています。
 
 [ブラウザで試す](https://atsushi-sunaga.github.io/seo-release-diff/) ｜ [固定版v1.0.0のZIPを取得](https://raw.githubusercontent.com/atsushi-sunaga/seo-release-diff/a6fdb8c2e1bb6bb82382cd650c54dbd1fe599a1a/release.zip)
 
